@@ -140,11 +140,57 @@ main {
     display: block;
 }
 
-.steps-container ul {
-    margin-left: 1rem;
+/* Search Container */
+.search-container {
+    max-width: 500px;
+    margin: 1.5rem auto 0;
+    position: relative;
 }
 
-.steps-container li {
-    margin: 0.3rem 0;
+#search-input {
+    width: 100%;
+    padding: 0.75rem 2.5rem 0.75rem 0.75rem;
+    border-radius: 25px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
 }
-a
+
+#search-input:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.3);
+}
+
+/* Recipe Counter */
+.recipe-info {
+    text-align: center;
+    margin: 0.5rem 0 1rem;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Favorite Button on Cards */
+.recipe-card {
+    position: relative; /* needed for absolute positioning inside */
+}
+
+.favorite-btn {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: none;
+    border: none;
+    font-size: 1.4rem;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.favorite-btn:hover {
+    transform: scale(1.2);
+}
+
+
+
+
+
+
+
